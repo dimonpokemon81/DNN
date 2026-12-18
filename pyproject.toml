@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dnn-nnd"
+version = "1.0.0"
+description = "A Python framework for static and dynamic neural networks built from scratch following Neural Network Design (2nd Ed.)."
+readme = "readme.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Pisekov Dmitriy" }
+]
+requires-python = ">=3.8"
+dependencies = [
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "PyQt5",
+    "sympy",
+    "ucimlrepo"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["DNN", "DNN_D", "DNN_F", "DNN_G", "DNN_TA"]
