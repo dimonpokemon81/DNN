@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="DNN Logo" width="180" />
+  <img src="assets/DNN.jpg" alt="DNN Logo" width="180" />
 </p>
 # DNN — Dynamic Neural Network
 
