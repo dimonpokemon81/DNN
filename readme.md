@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/logo.png" alt="DNN Logo" width="180" />
+</p>
 # DNN — Dynamic Neural Network
 
 A Python framework for static and dynamic neural networks, built from scratch while reading **Martin T. Hagan, Howard B. Demuth, Mark H. Beale, and Orlando De Jesús, *Neural Network Design* (2nd Edition)**.
