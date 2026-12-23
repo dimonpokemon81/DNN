@@ -5,7 +5,7 @@
 
 /* Dark Theme Overrides for Cayman */
 body {
-  background-color: #0d1117;
+  background-color: #10151b;
   color: #c9d1d9;
 }
 
@@ -90,6 +90,38 @@ body {
 
 .highlight .kv {
     color: #e6edf3;
+}
+
+.highlight .k, .highlight .kv {
+    color: #6487ff;
+    font-weight: bold;
+}
+
+.highlight .ow {
+    color: #8aa6f0;
+    font-weight: bold;
+}
+
+.highlight .nf {
+    color: #ce7979;
+    font-weight: bold;
+}
+
+.highlight .nt
+ {
+    color: #e2e2e2;
+}
+
+.highlight .mf {
+    color: #84ffff;
+}
+
+.highlight .mi {
+    color: #84ffff;
+}
+
+.highlight .bp {
+    color: #abffa8;
 }
 
 .site-footer {
