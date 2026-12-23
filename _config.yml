@@ -1,38 +1,15 @@
-# Site settings
 title: DNN — Dynamic Neural Network
-description: A Python framework for static and dynamic neural networks built from scratch following Neural Network Design (2nd Ed.).
+description: Python framework for static and dynamic neural networks (Neural Network Design, 2nd Ed.)
 url: "https://dimonpokemon81.github.io"
 baseurl: "/DNN"
 
-# Theme (Modern documentation theme with built-in dark mode)
-remote_theme: just-the-docs/just-the-docs
-color_scheme: dark
+theme: jekyll-theme-cayman
 
-# Plugins required for remote themes and SEO on GitHub Pages
-plugins:
-  - jekyll-remote-theme
-  - jekyll-seo-tag
+# Enables the "Download .zip", "Download .tar.gz", and "View on GitHub" buttons automatically
+show_downloads: true
 
-# Navigation & Download Links (Top-right header buttons)
-aux_links:
-  "View on GitHub":
-    - "https://github.com"
-  "Download ZIP":
-    - "https://github.com"
-  "Download TAR.GZ":
-    - "https://github.com"
-
-aux_links_new_tab: true
-
-# Enable built-in search bar
-search_enabled: true
-
-# Footer settings
-footer_content: "Copyright &copy; 2026 Pisekov Dmitriy. Distributed under the <a href=\"https://github.com\">MIT License</a>."
-
-# Back to top link
-back_to_top: true
-back_to_top_text: "Back to top"
-
-# MathJax support (so your $y(x) = \sin(2x)...$ equations render cleanly)
-math: mathjax
+github:
+  is_project_page: true
+  repository_url: https://github.com/dimonpokemon81/DNN
+  zip_url: https://github.com/dimonpokemon81/DNN/archive/refs/tags/v1.0.0.zip
+  tar_url: https://github.com/dimonpokemon81/DNN/archive/refs/tags/v1.0.0.tar.gz
