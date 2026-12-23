@@ -24,9 +24,9 @@ body {
   }
 
   code {
-    background-color: #161b22;
+    background-color: #222222;
     color: #e6edf3;
-    border: 1px solid #30363d;
+    border: 1px solid #484848
   }
 
   pre {
@@ -60,6 +60,36 @@ body {
   hr {
     background-color: #30363d;
   }
+}
+
+.highlight {
+    background-color: #0d1117;
+}
+
+.main-content pre {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+}
+
+.s {
+   color: #ff926f;
+}
+
+.kn {
+   color: #9d96ff;
+}
+
+.nn {
+   color: #48c172;
+}
+
+.o {
+    color: #fafafa;
+    font-weight: bold;
+}
+
+.kv {
+    color: #e6edf3;
 }
 
 .site-footer {
