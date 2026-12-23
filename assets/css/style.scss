@@ -14,6 +14,14 @@ body {
   background-image: linear-gradient(120deg, #0b132b, #1c2541, #3a506b);
 }
 
+#content > :first-child {
+    display: none;
+}
+
+#content > :nth-child(2) {
+    display: none;
+ }
+
 .main-content {
   h1, h2, h3, h4, h5, h6 {
     color: #58a6ff;
