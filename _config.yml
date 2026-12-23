@@ -5,11 +5,5 @@ baseurl: "/DNN"
 
 theme: jekyll-theme-cayman
 
-# Enables the "Download .zip", "Download .tar.gz", and "View on GitHub" buttons automatically
 show_downloads: true
 
-github:
-  is_project_page: true
-  repository_url: https://github.com/dimonpokemon81/DNN
-  zip_url: https://github.com/dimonpokemon81/DNN/archive/refs/tags/v1.0.0.zip
-  tar_url: https://github.com/dimonpokemon81/DNN/archive/refs/tags/v1.0.0.tar.gz
